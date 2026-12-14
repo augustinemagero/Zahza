@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+<title><h1>Augustine Magero</h1></title>
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+</head>
+<main>
+    <body>
+     <section>
+            <h2>Send a Message</h2>
+            <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+                <p>
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="subject">Subject:</label><br>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="General enquiry">General enquiry</option>
+                        <option value="Project collaboration">Project collaboration</option>
+                        <option value="Professional opportunity">Professional opportunity</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="6" cols="40" required></textarea>
+                </p>
+                <button type="submit">submit</button>
+            </form>
+        </section>
+        <footer>
+            <p>&copy; 2027 Augustine Magero. All rights reserved.</p>
+        </footer>
+    </body>
+</main>
